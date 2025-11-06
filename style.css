@@ -1,0 +1,15 @@
+.contact-grid{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.card .avatar{
+  width:56px; height:56px; border-radius:50%; object-fit:cover;
+  border:1px solid rgba(0,0,0,.1);
+}
+.card .sub{ white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.card .badge{ align-self:flex-start; }
+
+
+.card:hover{ transform: translateY(-1px); transition: .15s ease; }
